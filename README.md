@@ -6,9 +6,11 @@ Windows 64 位动作游戏试玩版。带上长矛、火铳、长剑和战锤，
 
 ## 下载与启动
 
-[下载 Windows x64 试玩包 v0.3.2](https://raw.githubusercontent.com/small-666/windmill-trial/main/releases/v0.3.2/Windmill-Windows-x64.zip)。完整解压到有写入权限的文件夹，双击「铳与风车.exe」。请保留目录里的运行库和数据文件。游戏支持离线游玩。
+[下载 Windows x64 试玩包 v0.3.3](https://raw.githubusercontent.com/small-666/windmill-trial/main/releases/v0.3.3/Windmill-Windows-x64.zip)。完整解压到有写入权限的文件夹，双击「铳与风车.exe」。请保留目录里的运行库和数据文件。游戏支持离线游玩。
 
 ## 战斗
+
+默认自由视角。选门时鼠标转向，Tab 打开路线菜单。可从游戏设置进入键位设置。火铳射程 8 米，弹容量 3 发。
 
 - WASD 移动，Shift 疾跑，空格翻滚。Q 锁定对手，F 喝药。
 - 左键轻击或开火，右键重击或蓄力。按 1 至 4 或滚轮换武，命中后换武可接追击。R 装填。
