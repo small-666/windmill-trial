@@ -1,10 +1,12 @@
 # 铳与风车
 
+三层地牢，每层四个探索关和一场首领战。清场后用 WASD 走进门内，或按 1 / 2 选择路线。群战中 Tab 切换目标。途中可锻造、交易、选遗物或献祭。
+
 Windows 64 位动作游戏试玩版。带上长矛、火铳、长剑和战锤，从余烬磨坊一路打到断翼王庭。
 
 ## 下载与启动
 
-[下载 Windows x64 试玩包 v0.2.0](https://raw.githubusercontent.com/small-666/windmill-trial/main/releases/v0.2.0/Windmill-Windows-x64.zip)。完整解压到有写入权限的文件夹，双击「铳与风车.exe」。请保留目录里的运行库和数据文件。游戏支持离线游玩。
+[下载 Windows x64 试玩包 v0.3.0](https://raw.githubusercontent.com/small-666/windmill-trial/main/releases/v0.3.0/Windmill-Windows-x64.zip)。完整解压到有写入权限的文件夹，双击「铳与风车.exe」。请保留目录里的运行库和数据文件。游戏支持离线游玩。
 
 ## 战斗
 
