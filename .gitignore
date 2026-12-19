@@ -2,3 +2,9 @@
 !/.gitignore
 !/README.md
 !/CHANGELOG.md
+!/windmill.txt
+!/releases/
+/releases/*
+!/releases/v*/
+/releases/v*/*
+!/releases/v*/Windmill-Windows-x64.zip
