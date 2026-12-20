@@ -4,9 +4,11 @@
 
 Windows 64 位动作游戏试玩版。带上长矛、火铳、长剑和战锤，从余烬磨坊一路打到断翼王庭。
 
+在主菜单选择「更新日志」可离线翻页，也可[在线查看历次更新](CHANGELOG.md)。
+
 ## 下载与启动
 
-[下载 Windows x64 试玩包 v0.3.14](https://raw.githubusercontent.com/small-666/windmill-trial/main/releases/v0.3.14/Windmill-Windows-x64.zip)。完整解压到有写入权限的文件夹，双击「铳与风车.exe」。请保留目录里的运行库和数据文件。游戏支持离线游玩。
+[下载 Windows x64 试玩包 v0.3.15](https://raw.githubusercontent.com/small-666/windmill-trial/main/releases/v0.3.15/Windmill-Windows-x64.zip)。完整解压到有写入权限的文件夹，双击「铳与风车.exe」。请保留目录里的运行库和数据文件。游戏支持离线游玩。
 
 ## 战斗
 
